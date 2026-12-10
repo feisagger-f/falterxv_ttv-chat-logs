@@ -1,0 +1,5 @@
+Twitch chat log
+Channel: falterxv
+Stream ID: 318830367448
+Timestamps: UTC (Twitch server time where available)
+
