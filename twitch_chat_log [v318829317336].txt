@@ -1,0 +1,7 @@
+Twitch chat log
+Channel: falterxv
+Stream ID: 318829317336
+Timestamps: UTC (Twitch server time where available)
+
+[2026-12-10T02:14:53.355Z] FalterXV: !rules [id=a3b49566-fc6f-45af-9cb2-8fd19850ad38]
+[2026-12-10T02:14:54.681Z] FalterXV: !guides [id=3e0f9634-e46d-436c-afc5-cd4d56eb9eee]
